@@ -181,6 +181,7 @@ React Native 学习资源精选仓库(汇聚知识，分享精华)
 * [movieapp](https://github.com/junedomingo/movieapp) : Discover Movies and TV shows - React Native
 * [C-Shopping-RN APP](https://github.com/huanghanzhilian/c-shopping-rn) : 一个精美的电商购物应用
 * [Quock](https://github.com/matteocelani/quock) : 基于 React Native 的开源 iPhone 客户端，用于和 Ollama Cloud 模型聊天（需要 ollama.com 账号，推理在云端运行）
+* [Off Grid AI Mobile](https://github.com/off-grid-ai/OGAM) : 基于 React Native 的离线 AI 应用（iOS/Android），在手机本地运行 GGUF 大模型聊天、图像理解、Whisper 语音转文字和 Stable Diffusion 图像生成，无需账号，数据不离开设备
 
 ## 框架
 

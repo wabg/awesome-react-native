@@ -350,6 +350,7 @@ React Native 学习资源精选仓库(汇聚知识，分享精华)
 - [reactotron](https://github.com/skellock/reactotron) 在终端检测React Dom和Reactive App
 - [react-native-windows](https://github.com/ReactWindows/react-native-windows) Windows平台的RN工具
 - [react-native-webpack-server](https://github.com/mjohnston/react-native-webpack-server) 用Webpack来编译React Native App
+- [@logbrew/react-native](https://github.com/LogBrewCo/sdk/tree/main/js/logbrew-react-native) 错误监控和崩溃分析SDK，支持Expo，每个错误关联日志、链路和版本
 
 ### TabLayout   
 

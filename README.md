@@ -333,6 +333,8 @@ React Native 学习资源精选仓库(汇聚知识，分享精华)
 * [react-native-fs](https://github.com/johanneslumpe/react-native-fs) 访问本地文件系统
 * [react-native-push-notification](https://github.com/zo0r/react-native-push-notification) 本地和远程通知
 * [react-native-touch-id](https://github.com/naoufal/react-native-touch-id) 调用TouchID认证
+* [react-native-push-doctor](https://github.com/farisbasha/react-native-push-doctor) 诊断推送通知收不到的原因（通知权限与渠道、电池优化、小米/OPPO/vivo 等厂商的后台限制、FCM 优先级降级），并打开对应的系统设置页面修复
+* [react-native-bg-timer-plus](https://github.com/farisbasha/react-native-bg-timer-plus) react-native-background-timer 的持续维护替代品，API 完全兼容，支持新旧架构
 
 ### Material Design
 

@@ -336,6 +336,7 @@ React Native 学习资源精选仓库(汇聚知识，分享精华)
 * [react-native-touch-id](https://github.com/naoufal/react-native-touch-id) 调用TouchID认证
 * [react-native-push-doctor](https://github.com/farisbasha/react-native-push-doctor) 诊断推送通知收不到的原因（通知权限与渠道、电池优化、小米/OPPO/vivo 等厂商的后台限制、FCM 优先级降级），并打开对应的系统设置页面修复
 * [react-native-bg-timer-plus](https://github.com/farisbasha/react-native-bg-timer-plus) react-native-background-timer 的持续维护替代品，API 完全兼容，支持新旧架构
+* [@howincodes/expo-dynamic-app-icon](https://github.com/farisbasha/expo-dynamic-app-icon) 运行时动态切换应用图标（iOS 与 Android 备用图标，支持 iOS 18 深色和着色图标），Expo 配置插件一次配置生成原生文件
 
 ### Material Design
 

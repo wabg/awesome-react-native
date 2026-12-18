@@ -312,6 +312,7 @@ React Native 学习资源精选仓库(汇聚知识，分享精华)
 * [react-native-gallery](https://github.com/ldn0x7dc/react-native-gallery) React Native图片组件库，支持常见手势。
 * [lottie-react-native](https://github.com/airbnb/lottie-react-native) 基于Lactie封装的渲染After Effects动画
 * [SpriteStudio Player for React Native](https://github.com/cri-middleware/SSPlayerForReactNative) 在React Native中播放SpriteStudio动画（.ssab），通过React Native Skia原生绘制，支持Expo（iOS/Android，仅新架构）。[SpriteStudio](https://www.webtech.co.jp/eng/spritestudio/)是一款2D动画工具，美术人员可以为自己的插画添加骨骼、网格变形和特效。
+* [Bklit UI](https://github.com/bklit/bklit-ui) 动画图表组件库（折线图、面积图、柱状图等），React Native版本基于Skia和Reanimated，支持Expo，目前处于beta阶段
 
 ### 数据存储
 

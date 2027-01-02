@@ -423,6 +423,7 @@ React Native 学习资源精选仓库(汇聚知识，分享精华)
 * [React Developer Tools](https://github.com/facebook/react-devtools) 一个扩展程序，允许检查Chrome和Firefox开发人员工具中的React组件层次结构。 [Chrome Plug](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi) [github](https://github.com/facebook/react-devtools)
 * [react-native-rename](https://github.com/junedomingo/react-native-rename) : Rename react-native app with just one command
 * [native-anything](https://github.com/farisbasha/native-anything) 将 React Native / Expo 应用逐屏迁移到 SwiftUI 的 Agent 技能与命令行工具，每个屏幕都在 iOS 模拟器上与原应用对比验证，并生成像素一致性看板
+* [TE2SR Screenshot Checker](https://te2sr.com/tools/play-store-screenshot-checker) 免费在线工具，提交应用前检查 Google Play（含 2027 年 4 月起要求的折叠屏比例）和 App Store 截图的尺寸、比例与 PNG 透明通道，图片仅在浏览器本地处理
 
 ## 视频   
 
